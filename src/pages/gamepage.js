@@ -6,7 +6,7 @@ import { MessageBox } from "../components/message_box";
 
 export function GamePage(){
     const game_page = document.createElement("div");
-    game_page.className = "bg-gradient-to-br from-[#ffe4ec] via-[#fff0f5] to-[#ffd9e8] flex flex-col items-center justify-center gap-10 h-110 w-120 border border-violet-400 rounded-2xl p-6 bg-white shadow-[0_8px_25px_rgba(139,92,246,0.25),0_15px_40px_rgba(217,70,239,0.25)]";
+    game_page.className = "bg-gradient-to-br from-[#ffe4ec] via-[#fff0f5] to-[#ffd9e8] flex flex-col items-center justify-center gap-10 h-110 w-120 border border-violet-400 rounded-2xl p-6 bg-white shadow-[0_8px_25px_rgba(139,92,246,0.25),0_15px_40px_rgba(217,70,239,0.25)] h-180";
 
     // Componenti
     const header = GameHeader();
